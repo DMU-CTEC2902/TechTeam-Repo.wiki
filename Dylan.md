@@ -1,0 +1,1 @@
+I am one of the two developers for the project and will be creating the code and interface for some web pages. I will be using class diagrams, erd's etc, that the system analyst's create to aid me with producing  the films, actors and directors pages along with the data that is stored in a database.
